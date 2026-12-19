@@ -141,7 +141,7 @@ const CONFIG = {
     // ========================================
 
     debug: {
-        showHitboxes: true,
+        showHitboxes: false,
         runnerHitboxColor: "#00FF00",
         obstacleHitboxColor: "#FF0000",
         hitboxLineWidth: 2
