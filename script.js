@@ -68,8 +68,8 @@ const CONFIG = {
         imageOffsetX: 0,
         imageOffsetY: 20,
         groundOffset: 0,
-        hitboxPaddingX: 2,
-        hitboxPaddingY: 2
+        hitboxPaddingX: 40,
+        hitboxPaddingY: 40
     },
 
 
