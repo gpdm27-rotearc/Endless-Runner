@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive viewport settings -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the browser tab title here. -->
+    <title>Deadline Dash - Beat the Deadline!</title>
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph title here. -->
+    <meta property="og:title" content="Deadline Dash - Beat the Deadline!">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph description here. -->
+    <meta property="og:description" content="Race against time, avoid office distractions, and finish your tasks before the deadline in this fun endless runner game!">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Replace with your public game URL. -->
+    <meta property="og:url" content="https://your-public-game-url.com">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Replace with your public preview image URL. -->
+    <meta property="og:image" content="https://your-public-game-url.com/preview.png">
+
+    <meta property="og:type" content="website">
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <!-- GAME HEADER -->
+
+        <header class="game-header">
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the main displayed game title here. -->
+            <h1 id="gameTitle">Deadline Dash</h1>
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the game description here. -->
+            <p id="gameDescription">
+                The office is chaotic, distractions are everywhere, and your deadline
+                is getting closer! Help our exhausted but determined employee race
+                through the office, avoid distractions, and finish the work before
+                time runs out!
+            </p>
+
+        </header>
+
+
+        <!-- SCOREBOARD -->
+
+        <section class="scoreboard">
+
+            <div class="score-box">
+                <span>Current Score</span>
+                <strong id="scoreDisplay">0</strong>
+            </div>
+
+            <div class="score-box">
+                <span>High Score</span>
+                <strong id="highScoreDisplay">0</strong>
+            </div>
+
+        </section>
+
+
+        <!-- GAME CANVAS -->
+
+        <section class="game-area">
+
+            <canvas
+                id="gameCanvas"
+                width="960"
+                height="450"
+                aria-label="Deadline Dash endless runner game.">
+                Your browser does not support HTML5 Canvas.
+            </canvas>
+
+
+            <!-- GAME OVER / START OVERLAY -->
+
+            <div id="gameOverlay" class="game-overlay">
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over heading here. -->
+                <h2 id="overlayTitle">Ready to Beat the Deadline?</h2>
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over message here. -->
+                <p id="overlayMessage">
+                    Get ready to run! Avoid the distractions and complete your
+                    tasks before the deadline.
+                </p>
+
+                <button
+                    id="startButton"
+                    type="button"
+
+                    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Start button label here. -->
+                    data-start-text="Start Game"
+
+                    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Restart button label here. -->
+                    data-restart-text="Restart Game">
+
+                    Start Game
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAME INSTRUCTIONS -->
+
+        <section class="instructions">
+
+            <h2>How to Play</h2>
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change gameplay instructions here. -->
+            <p id="gameInstructions">
+                Press <strong>SPACE</strong> or <strong>ARROW UP</strong>,
+                or simply <strong>CLICK</strong> or <strong>TAP</strong>
+                the game screen to jump over obstacles.
+            </p>
+
+            <ul>
+                <li>Avoid the music band and video distractions.</li>
+                <li>Jump over obstacles to keep working!</li>
+                <li>Collect points as you survive longer.</li>
+                <li>Beat your previous high score!</li>
+            </ul>
+
+        </section>
+
+
+        <!-- ASSET LOADING STATUS -->
+
+        <p id="assetStatus" class="asset-status" aria-live="polite">
+            Loading game...
+        </p>
+
+
+        <!-- GAME FOOTER -->
+
+        <footer class="game-footer">
+            <p>
+                Deadline Dash | Stay Focused. Keep Running. Beat the Deadline!
+            </p>
+        </footer>
+
+    </main>
+
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

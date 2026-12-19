@@ -1,0 +1,702 @@
+
+/* ============================================
+   CUSTOMIZATION AND ADJUSTMENT — CSS
+   Change the values below to customize
+   the appearance of the game.
+   ============================================ */
+
+:root {
+
+    /* ========================================
+       A. PAGE BACKGROUND
+       ======================================== */
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the page's background color. */
+    --page-background: #eaf3ff;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Replace none with url("assets/page-bg.png")
+       to use a page background image. */
+    --page-background-image: none;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust how the background image fills the page. */
+    --page-background-size: cover;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust the background image position. */
+    --page-background-position: center;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Set how the background image repeats. */
+    --page-background-repeat: no-repeat;
+
+
+    /* ========================================
+       B. GAME COLORS
+       ======================================== */
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Main theme color: office blue. */
+    --primary-color: #2878c8;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Secondary theme color: urgent orange. */
+    --secondary-color: #ff8c42;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Main text color. */
+    --text-color: #17365d;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Secondary text color. */
+    --secondary-text-color: #64748b;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Background color inside the game canvas area. */
+    --game-background-color: #dceeff;
+
+
+    /* ========================================
+       C. FONT AND TEXT
+       ======================================== */
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the font used throughout the page. */
+    --font-family: Arial, Helvetica, sans-serif;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust the main game title size. */
+    --game-title-size: 42px;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust the game description font size. */
+    --description-font-size: 16px;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust the gameplay instructions font size. */
+    --instructions-font-size: 15px;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust the scoreboard number size. */
+    --score-font-size: 28px;
+
+
+    /* ========================================
+       D. GAME CONTAINER
+       ======================================== */
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Set the maximum width of the game. */
+    --game-max-width: 1000px;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the game canvas border color. */
+    --game-border-color: #2878c8;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the game canvas border thickness. */
+    --game-border-width: 4px;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Round the corners of the game canvas. */
+    --game-border-radius: 14px;
+
+
+    /* ========================================
+       E. BUTTONS
+       ======================================== */
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the Start and Restart button color. */
+    --button-background: #ff8c42;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the button text color. */
+    --button-text-color: #ffffff;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the button color when hovered. */
+    --button-hover-background: #e66d24;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust the button corner roundness. */
+    --button-border-radius: 10px;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Adjust the button's internal spacing. */
+    --button-padding: 14px 32px;
+
+
+    /* ========================================
+       F. SCORE DISPLAY
+       ======================================== */
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the background of the scoreboard. */
+    --score-background: #ffffff;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the scoreboard text color. */
+    --score-text-color: #17365d;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the scoreboard border color. */
+    --score-border-color: #b7d7f5;
+
+
+    /* ========================================
+       G. GAME OVER OVERLAY
+       ======================================== */
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the dark transparent overlay. */
+    --overlay-background: rgba(13, 35, 61, 0.75);
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the Game Over panel background. */
+    --overlay-panel-background: #ffffff;
+
+    /* CUSTOMIZATION AND ADJUSTMENT:
+       Change the Game Over heading color. */
+    --overlay-title-color: #e34b4b;
+
+}
+
+
+/* ============================================
+   END OF CUSTOMIZATION AND ADJUSTMENT
+   CSS STYLING BELOW
+   ============================================ */
+
+
+/* ============================================
+   1. GENERAL PAGE SETTINGS
+   ============================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    padding: 25px 15px;
+
+    font-family: var(--font-family);
+    color: var(--text-color);
+
+    background-color: var(--page-background);
+    background-image: var(--page-background-image);
+    background-size: var(--page-background-size);
+    background-position: var(--page-background-position);
+    background-repeat: var(--page-background-repeat);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+/* ============================================
+   2. MAIN GAME CONTAINER
+   ============================================ */
+
+.game-container {
+    width: 100%;
+    max-width: var(--game-max-width);
+
+    margin: 0 auto;
+    padding: 25px;
+
+    background-color: #ffffff;
+
+    border: 1px solid #d5e5f5;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(30, 75, 120, 0.12);
+
+    text-align: center;
+}
+
+
+/* ============================================
+   3. GAME HEADER
+   ============================================ */
+
+.game-header {
+    margin-bottom: 22px;
+}
+
+.game-header h1 {
+    font-size: var(--game-title-size);
+    font-weight: 800;
+
+    color: var(--primary-color);
+
+    margin-bottom: 12px;
+
+    letter-spacing: 1px;
+}
+
+.game-header p {
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    font-size: var(--description-font-size);
+    line-height: 1.6;
+
+    color: var(--secondary-text-color);
+}
+
+
+/* ============================================
+   4. SCOREBOARD
+   ============================================ */
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+
+    margin: 20px auto;
+}
+
+.score-box {
+    min-width: 160px;
+
+    padding: 12px 22px;
+
+    background-color: var(--score-background);
+
+    border: 2px solid var(--score-border-color);
+    border-radius: 12px;
+
+    box-shadow: 0 3px 8px rgba(30, 75, 120, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+}
+
+.score-box span {
+    font-size: 13px;
+    font-weight: bold;
+
+    color: var(--secondary-text-color);
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.score-box strong {
+    font-size: var(--score-font-size);
+    font-weight: 800;
+
+    color: var(--score-text-color);
+}
+
+
+/* ============================================
+   5. GAME AREA AND CANVAS
+   ============================================ */
+
+.game-area {
+    position: relative;
+
+    width: 100%;
+
+    margin: 20px auto;
+
+    overflow: hidden;
+
+    background-color: var(--game-background-color);
+
+    border: var(--game-border-width) solid
+            var(--game-border-color);
+
+    border-radius: var(--game-border-radius);
+
+    box-shadow: 0 5px 15px rgba(30, 75, 120, 0.15);
+
+    line-height: 0;
+}
+
+#gameCanvas {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 960 / 450;
+
+    background-color: var(--game-background-color);
+
+    object-fit: contain;
+}
+
+
+/* ============================================
+   6. GAME START / GAME OVER OVERLAY
+   ============================================ */
+
+.game-overlay {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 20px;
+
+    background-color: var(--overlay-background);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    line-height: normal;
+
+    z-index: 10;
+}
+
+.game-overlay h2 {
+    max-width: 90%;
+
+    margin-bottom: 15px;
+
+    font-size: 30px;
+    font-weight: 800;
+
+    color: var(--overlay-title-color);
+}
+
+.game-overlay p {
+    max-width: 450px;
+
+    margin-bottom: 22px;
+
+    font-size: 16px;
+    line-height: 1.6;
+
+    color: var(--text-color);
+}
+
+
+/* ============================================
+   7. START AND RESTART BUTTON
+   ============================================ */
+
+#startButton {
+    display: inline-block;
+
+    padding: var(--button-padding);
+
+    background-color: var(--button-background);
+    color: var(--button-text-color);
+
+    border: none;
+    border-radius: var(--button-border-radius);
+
+    font-family: var(--font-family);
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+    box-shadow: 0 4px 8px rgba(230, 109, 36, 0.25);
+}
+
+#startButton:hover {
+    background-color: var(--button-hover-background);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 12px rgba(230, 109, 36, 0.3);
+}
+
+#startButton:active {
+    transform: translateY(0);
+}
+
+#startButton:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+
+/* ============================================
+   8. GAME INSTRUCTIONS
+   ============================================ */
+
+.instructions {
+    margin: 25px auto 10px;
+
+    padding: 20px;
+
+    background-color: #f2f8ff;
+
+    border: 1px solid #d5e5f5;
+    border-radius: 12px;
+
+    text-align: left;
+}
+
+.instructions h2 {
+    margin-bottom: 12px;
+
+    font-size: 21px;
+    font-weight: 800;
+
+    color: var(--primary-color);
+
+    text-align: center;
+}
+
+.instructions p {
+    margin-bottom: 12px;
+
+    font-size: var(--instructions-font-size);
+    line-height: 1.6;
+
+    color: var(--text-color);
+
+    text-align: center;
+}
+
+.instructions strong {
+    color: #e66d24;
+}
+
+.instructions ul {
+    max-width: 600px;
+
+    margin: 0 auto;
+
+    padding-left: 25px;
+
+    font-size: var(--instructions-font-size);
+    line-height: 1.9;
+
+    color: var(--secondary-text-color);
+}
+
+.instructions li {
+    padding-left: 5px;
+}
+
+
+/* ============================================
+   9. ASSET STATUS
+   ============================================ */
+
+.asset-status {
+    margin: 15px auto;
+
+    font-size: 13px;
+
+    color: var(--secondary-text-color);
+}
+
+
+/* ============================================
+   10. GAME FOOTER
+   ============================================ */
+
+.game-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+
+    border-top: 1px solid #d5e5f5;
+}
+
+.game-footer p {
+    font-size: 13px;
+
+    color: var(--secondary-text-color);
+}
+
+
+/* ============================================
+   11. RESPONSIVE DESIGN - TABLETS
+   ============================================ */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .game-container {
+        padding: 18px;
+    }
+
+    .game-header h1 {
+        font-size: 34px;
+    }
+
+    .game-header p {
+        font-size: 14px;
+    }
+
+    .scoreboard {
+        gap: 12px;
+    }
+
+    .score-box {
+        min-width: 135px;
+        padding: 10px 15px;
+    }
+
+    .score-box strong {
+        font-size: 24px;
+    }
+
+    .game-overlay h2 {
+        font-size: 25px;
+    }
+
+    .game-overlay p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ============================================
+   12. RESPONSIVE DESIGN - MOBILE PHONES
+   ============================================ */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 10px 6px;
+    }
+
+    .game-container {
+        padding: 12px 8px;
+
+        border-radius: 12px;
+    }
+
+    .game-header {
+        margin-bottom: 15px;
+    }
+
+    .game-header h1 {
+        font-size: 27px;
+    }
+
+    .game-header p {
+        font-size: 13px;
+    }
+
+    .scoreboard {
+        gap: 8px;
+        margin: 15px auto;
+    }
+
+    .score-box {
+        min-width: 0;
+        flex: 1;
+
+        padding: 9px 5px;
+    }
+
+    .score-box span {
+        font-size: 10px;
+    }
+
+    .score-box strong {
+        font-size: 21px;
+    }
+
+    .game-area {
+        margin: 15px auto;
+
+        border-width: 3px;
+        border-radius: 9px;
+    }
+
+    .game-overlay {
+        padding: 10px;
+    }
+
+    .game-overlay h2 {
+        font-size: 19px;
+        margin-bottom: 8px;
+    }
+
+    .game-overlay p {
+        font-size: 11px;
+        margin-bottom: 12px;
+    }
+
+    #startButton {
+        padding: 10px 20px;
+
+        font-size: 13px;
+    }
+
+    .instructions {
+        padding: 14px 10px;
+        margin-top: 15px;
+    }
+
+    .instructions h2 {
+        font-size: 18px;
+    }
+
+    .instructions p,
+    .instructions ul {
+        font-size: 12px;
+    }
+
+    .instructions ul {
+        padding-left: 20px;
+    }
+
+    .game-footer p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* ============================================
+   13. ACCESSIBILITY
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}
